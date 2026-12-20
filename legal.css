@@ -19,6 +19,7 @@ h2 { font-family: "New York", Georgia, serif; font-size: 22px; margin: 30px 0 6p
 h3 { font-size: 17px; margin: 22px 0 2px; }
 .updated { color: var(--muted); font-size: 14px; margin-top: 0; }
 a { color: var(--tint-text); }
-ul { padding-left: 22px; }
+ul, ol { padding-left: 22px; }
 li { margin: 6px 0; }
 .links { margin-top: 32px; color: var(--muted); font-size: 15px; }
+a.button { display: inline-block; background: var(--tint-text); color: var(--surface); padding: 12px 22px; border-radius: 999px; font-weight: 600; text-decoration: none; }
